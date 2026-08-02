@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD App</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-slate-100">
+
+    <div class="max-w-6xl mx-auto py-10 px-5">
+
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+
+            <h1 class="text-4xl font-bold text-center text-slate-800 mb-8">
+                📋 Task Manager
+            </h1>
+
+            
+            <div class="space-y-5">
+
+                <input id="title" type="text" placeholder="Task Title..."
+                    class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                <textarea id="description" placeholder="Task Description..." rows="5"
+                    class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"></textarea>
+
+                <select id="status"
+                    class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="Not Started">Not Started</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Done">Done</option>
+                </select>
+
+                <button id="addTaskBtn"
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold duration-300">
+                    Add Task
+                </button>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="flex flex-col md:flex-row gap-4 mt-8">
+
+            <input id="search" type="text" placeholder="🔍 Search..."
+                class="flex-1 border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+            <select id="filterStatus"
+                class="border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <option value="All">All Status</option>
+                <option value="Not Started">Not Started</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Done">Done</option>
+            </select>
+
+            <button id="sortBtn" class="bg-green-600 hover:bg-green-700 text-white px-8 rounded-lg duration-300">
+                Sort A-Z
+            </button>
+
+        </div>
+
+       
+
+        <div id="tasksContainer" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
